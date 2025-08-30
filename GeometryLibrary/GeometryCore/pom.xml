@@ -10,7 +10,6 @@
   </parent>
 
   <artifactId>GeometryCore</artifactId>
-  <version>1.1.0</version>
-  <name>GeometryCore</name>
   <packaging>jar</packaging>
+  <name>GeometryCore</name>
 </project>
